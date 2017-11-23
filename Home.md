@@ -1,1 +1,1 @@
-Welcome to the Godot_tutorial wiki!
+고도 엔진 튜토리얼 위키입니다.
